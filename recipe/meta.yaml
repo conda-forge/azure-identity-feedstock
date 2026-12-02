@@ -1,5 +1,5 @@
 {% set name = "azure-identity" %}
-{% set version = "1.27.0" %}
+{% set version = "1.27.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/azure_identity-{{ version }}.tar.gz
-  sha256: 6a4c50e25e8e9a47b324a95ad024897e56cb3c6241e0094e93b126a2bf71edc5
+  sha256: 27f2bab0b12b159128ea9d8c3b4afeb4b15254f042d8935f031f953b27454e23
 
 build:
   number: 0
